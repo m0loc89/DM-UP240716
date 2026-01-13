@@ -1,0 +1,54 @@
+1.¿Qué es html y para que sirve?
+Es un Lenguaje de Marcado de Hipertexto (HTML) se utiliza para estructurar y desplegar una página web y sus contenidos.
+
+2.¿Cuál es la diferencia entre html, CSS y JavaScript?
+HTML es la estructura que tendrá la pagina
+CSS es el estilo que va a tener.
+JavaScript es la funcionalidad que tendrá la pagina.
+
+3.¿Porqué html no es un lenguaje de programación?
+Es un lenguaje de marcado que solo estructura el contenido, que carece de lógica y funciones.
+
+4.¿Cuál es la estructura básica de html?
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+    <h1></h1>
+  </body>
+</html>
+
+<head>: Almacena información sobre la página web, no directamente visible para el usuario.  
+<body>: Contiene todo el contenido que se muestra en la página web.
+
+5.¿Qué es una etiqueta en html, especifica cual es la etiqueta de cierra y apertura y cual es el contenido?
+Es un fragmento de código que define la estructura de un contenido en la web. Su función principal es indicar al navegador cómo debe mostrar un elemento determinado en la página.
+
+<p> (entrada)
+  Hola Mundo! (contenido)
+</p> (cierre)
+
+6.¿Qué es un atributo en html y para que sirve?
+Es una palabra clave que proporciona información adicional sobre un elemento HTML, modificando su comportamiento o apariencia
+
+Sirve para:
+
+identificar elementos
+agregar enlaces
+modificar comportamiento
+
+Ejemplo:
+<a href="https://google.com">Ir a Google</a>
+El atributo es href, lo que hace es una referencia para poder ir a un lugar.
+
+7.¿Qué es el atributo class?
+Es un identificador reutilizable para agrupar múltiples elementos con estilos o comportamientos similares.
+
+8.¿Que es el atributo ID?
+El atributo id especifica un identificador único para un elemento HTML . Su valor debe ser único dentro del documento HTML.
+
+9.¿Como se escribe un atributo? con un ejemplo y escritura y estructura?
+Estructura:
+<img src="Gatitos.jpg" alt="Cargando la ternura :)">
